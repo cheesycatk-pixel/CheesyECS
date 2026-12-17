@@ -57,7 +57,7 @@ world:ChangeEntity("Player", {
 world:RemoveEntity("Player")
 ```
 
-# - _Categories_
+# _Categories_
 Categories allow you to organize entities into groups
 
 - Creating a Category:

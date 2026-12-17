@@ -1,2 +1,12 @@
 # CheesyECS
-A small ECS i made for my game i'm currently working on using raylua
+A small ECS i made for my game i'm currently working which is using using raylua
+
+# HOW TO USE
+## _Features_
+- Multiple independent worlds
+- Entity creation, removal, modification, and retrieval
+- Category management
+- Built-in entity filters
+- Custom filter functions
+- Category-based filtering and queries
+- Extensible architecture

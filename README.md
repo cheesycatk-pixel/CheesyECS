@@ -10,3 +10,8 @@ A small ECS i made for my game i'm currently working which is using using raylua
 - Custom filter functions
 - Category-based filtering and queries
 - Extensible architecture
+
+Installation
+Download or clone this repository:
+
+```git clone [https://github.com/cheesycatk-pixel/Che](https://github.com/cheesycatk-pixel/CheesyECS)```

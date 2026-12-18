@@ -2,26 +2,6 @@ local ecs = {
     worlds = {}
 }
 
-local function CopyTable(original)
-    local copy = {}
-
-    for k, v in pairs(original) do
-        copy[k] = v
-    end
-
-    return copy
-end
-
-local function MatchFilter(Current, Required)
-    for name, value in pairs(Required) do
-        if Current[name] ~= value then
-            return false
-        end
-    end
-
-    return true
-end
-
 function ecs.new(WorldName)
     ecs.worlds[WorldName] = {
         Entities = {};
@@ -190,9 +170,22 @@ function ecs.new(WorldName)
                 self:UpdateFilter()
 
                 local current = self:GetCurrentFilter()
+                local result = true
 
-                if MatchFilter(current, FilterList) then
-                    Select[i] = CopyTable(current)
+                for name, value in pairs(FilterList) do
+                    if current[name] ~= value then
+                        result = false
+                    end
+                end
+
+                if result then
+                    local copy = {}
+
+                    for k, v in pairs(current) do
+                        copy[k] = v
+                    end
+
+                    Select[i] = copy
                 end
 
                 self.FilterEntitySelect = nil
